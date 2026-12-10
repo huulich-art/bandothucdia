@@ -1,7 +1,7 @@
 {
-  "versionCode": 27,
+  "versionCode": 28,
   "versionName": "1.7.0",
   "apk": "https://github.com/huulich-art/bandothucdia/releases/latest/download/BanDoThucDia.apk",
-  "sha256": "f4e1564b919588d0c84c640b0d9785740982083d365b2ebd3d6effe6879181df",
-  "notes": "- Đọc file TAB font .VnTime (TCVN3), TAB MapInfo bản mới\n- Tô màu hiện trạng rừng giống QGIS (DTK chấm xanh, DTTS tam giác), viền chấm\n- Chọn trường cho nhãn tử số / mẫu số\n- Tự tạo số hiệu tiểu khu, khoảnh từ file TAB\n- Bản đồ mượt hơn, nhãn không chồng đè"
+  "sha256": "b0a14e4ac1d560f80dec0bb2f1f58c1d6db3c1e4c6255d2145c0b32e9be724ff",
+  "notes": "- Đọc file TAB font .VnTime (TCVN3), TAB MapInfo bản mới\n- Tô màu hiện trạng rừng giống QGIS (DTK chấm xanh, DTTS tam giác), viền chấm\n- Chọn trường cho nhãn tử số / mẫu số\n- Tự tạo số hiệu tiểu khu, khoảnh từ file TAB\n- Bản đồ mượt hơn, nhãn không chồng đè\n- Nhập file lớn không bị treo: tự đề nghị giảm số điểm"
 }
