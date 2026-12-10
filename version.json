@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "1.6.7",
+  "versionCode": 27,
+  "versionName": "1.7.0",
   "apk": "https://github.com/huulich-art/bandothucdia/releases/latest/download/BanDoThucDia.apk",
-  "sha256": "f7006f2e5df50cb99a4cd4f15bb83451a88e542b0891bf9559e4e60c4da29ffb",
-  "notes": "- Bản đồ mượt hơn khi có nhiều lớp\n- Bảng giá key, nút liên hệ Zalo\n- Tách riêng các nút Sửa / Chụp ảnh / Xóa và Đóng / Mở / Chia sẻ\n- Có thể gỡ key khỏi máy (Bản quyền → Gỡ key)\n- Bật/tắt lớp bằng nút con mắt, phản hồi nhanh\n- Xuất dữ liệu: không chọn sẵn lớp nào"
+  "sha256": "f4e1564b919588d0c84c640b0d9785740982083d365b2ebd3d6effe6879181df",
+  "notes": "- Đọc file TAB font .VnTime (TCVN3), TAB MapInfo bản mới\n- Tô màu hiện trạng rừng giống QGIS (DTK chấm xanh, DTTS tam giác), viền chấm\n- Chọn trường cho nhãn tử số / mẫu số\n- Tự tạo số hiệu tiểu khu, khoảnh từ file TAB\n- Bản đồ mượt hơn, nhãn không chồng đè"
 }
