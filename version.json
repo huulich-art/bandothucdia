@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "1.6.6",
+  "versionCode": 21,
+  "versionName": "1.6.7",
   "apk": "https://github.com/huulich-art/bandothucdia/releases/latest/download/BanDoThucDia.apk",
-  "sha256": "42e1ce338974774629dbdefcc5703dcabb6a97aa2d1545fcc99ffcb78dedff6a",
-  "notes": "- Nút Tạm dừng/Tiếp tục khi vẽ đường, vùng (cả trên thông báo khi chạy nền)\n- Nút thu gọn thanh công cụ vẽ\n- Tự kiểm tra cập nhật từ GitHub"
+  "sha256": "59b910b74d9f373d72ed00ccecd3306dda5045d7b108d1d48ca3e3008d943493",
+  "notes": "- Đường/Vùng: chọn Vẽ thủ công hoặc Tạo từ GPS\n- Tạo từ GPS: nút tạm dừng/tiếp tục, kết thúc, hủy (cả trên thông báo khi chạy nền)\n- Nút thu gọn thanh công cụ vẽ"
 }
