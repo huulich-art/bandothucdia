@@ -1,0 +1,7 @@
+{
+  "versionCode": 15,
+  "versionName": "1.6.1",
+  "apk": "DAN_DUONG_DAN_TAI_APK_VAO_DAY",
+  "sha256": "e3a1f13cce2464dc76209db6b221ebc4ae0e473df514b1ecb17a76a96e6942b1",
+  "notes": "- Ảnh: dòng tọa độ gọn (WGS-84: ..., VN-2000: ...)\n- Nút Thư viện ảnh cạnh nút máy ảnh\n- Tự chuyển offline khi mất mạng"
+}
