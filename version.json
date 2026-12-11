@@ -1,8 +1,8 @@
 {
-  "versionCode": 31,
+  "versionCode": 32,
   "versionName": "1.7.1",
   "apk": "https://github.com/huulich-art/bandothucdia/releases/latest/download/BanDoThucDia.apk",
-  "sha256": "7a6f1e021ce74a9b84912217ab0e39ad3fc5e3481e266bdb73f5e230be6111b2",
-  "notes": "Bản dựng 02: chỉnh sửa được bố trí ô ký trong biên bản (chuyển hàng, bỏ ô, sắp xếp lại tự động); người lập không lặp lại ô ký trong cơ quan của mình.",
-  "build": 2
+  "sha256": "ed76327009b4706d1689299f77f6d28ad49d57224100094ae3648baed345e24b",
+  "notes": "Bản dựng 03: ô ký biên bản mỗi người một ô, chuyển được giữa các ô/hàng, sửa được nội dung từng ô; hàng 1 ưu tiên đầy, hàng 2 người chỉ in 2 ô; câu kết \"giao cho mỗi bên 01 bản có giá trị như nhau\".",
+  "build": 3
 }
