@@ -1,8 +1,8 @@
 {
-  "versionCode": 36,
+  "versionCode": 37,
   "versionName": "1.7.1",
   "apk": "https://github.com/huulich-art/bandothucdia/releases/latest/download/BanDoThucDia.apk",
-  "sha256": "ad9e884378971e19dd5ff02b9e58317eb3bdbf94960a517402fd63ffbb4421a9",
-  "notes": "Bản dựng 07: GPS bắt vệ tinh nhanh hơn (A-GPS), vị trí kết hợp khi chưa có GPS, đo trung bình 30 lần; sửa giao diện tràn màn hình trên Xiaomi/Android 15; nút phóng to chuyển sang bên phải; mở app không còn đơ khi có lớp lớn.",
-  "build": 7
+  "sha256": "2fc1703080f2fcf41815fcc77ce9607963379818949e850a7e043cc389661fd2",
+  "notes": "Bản dựng 08: báo có bản mới mỗi khi mở ứng dụng; GPS bắt nhanh hơn, đo trung bình 30 lần; sửa tràn màn hình Xiaomi; mở app không đơ.",
+  "build": 8
 }
