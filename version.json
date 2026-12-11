@@ -1,8 +1,8 @@
 {
-  "versionCode": 32,
+  "versionCode": 33,
   "versionName": "1.7.1",
   "apk": "https://github.com/huulich-art/bandothucdia/releases/latest/download/BanDoThucDia.apk",
-  "sha256": "ed76327009b4706d1689299f77f6d28ad49d57224100094ae3648baed345e24b",
-  "notes": "Bản dựng 03: ô ký biên bản mỗi người một ô, chuyển được giữa các ô/hàng, sửa được nội dung từng ô; hàng 1 ưu tiên đầy, hàng 2 người chỉ in 2 ô; câu kết \"giao cho mỗi bên 01 bản có giá trị như nhau\".",
-  "build": 3
+  "sha256": "fe714a26fd27a26b0573be83470584fd6745deaa6875b4b7476e2fa647eaa516",
+  "notes": "Bản dựng 04: cập nhật cài trực tiếp trong app, không cần tắt Play Protect (nếu được hỏi chọn \"Vẫn cài đặt\"); ô ký biên bản chuyển tay được tối đa 4 ô mỗi hàng.",
+  "build": 4
 }
