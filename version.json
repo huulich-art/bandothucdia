@@ -1,8 +1,8 @@
 {
-  "versionCode": 34,
+  "versionCode": 35,
   "versionName": "1.7.1",
   "apk": "https://github.com/huulich-art/bandothucdia/releases/latest/download/BanDoThucDia.apk",
-  "sha256": "9a2bdabdaa55fc03e27e44a57900d049b8805fa30cbb3fca9bd826976b38bc06",
-  "notes": "Bản dựng 05: biên bản để trống cơ quan thì quốc hiệu tự căn giữa trang; cập nhật không cần tắt Play Protect; ô ký tối đa 4 ô mỗi hàng.",
-  "build": 5
+  "sha256": "b054d2b51a0313996dd708ccd4d54db5bca527db40f1f71dd7d1b054a25d610a",
+  "notes": "Bản dựng 06: bản cập nhật tải về được lưu thêm vào Tải xuống/BanDoThucDia.apk; nếu cài quá lâu, app hướng dẫn tắt mạng và có nút Cài lại. Cập nhật không cần tắt Play Protect.",
+  "build": 6
 }
