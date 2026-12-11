@@ -1,8 +1,8 @@
 {
-  "versionCode": 30,
+  "versionCode": 31,
   "versionName": "1.7.1",
   "apk": "https://github.com/huulich-art/bandothucdia/releases/latest/download/BanDoThucDia.apk",
-  "sha256": "f0c1faa8f85e9d12a47fb96ac7214a7f06ff5bd01a93d0d8db6bf47b4b3c0521",
-  "notes": "Bản 1.7.1 (bản dựng 01): thêm chức năng Tạo biên bản (xuất file Word theo mẫu); đổi tên Tạo trang in; số tiểu khu màu xanh dương, nét đậm; nhãn lô về tâm lô khi phóng to từ mức 17.",
-  "build": 1
+  "sha256": "7a6f1e021ce74a9b84912217ab0e39ad3fc5e3481e266bdb73f5e230be6111b2",
+  "notes": "Bản dựng 02: chỉnh sửa được bố trí ô ký trong biên bản (chuyển hàng, bỏ ô, sắp xếp lại tự động); người lập không lặp lại ô ký trong cơ quan của mình.",
+  "build": 2
 }
