@@ -1,8 +1,8 @@
 {
-  "versionCode": 41,
-  "versionName": "1.7.1",
+  "versionCode": 44,
+  "versionName": "1.8.0",
   "apk": "https://github.com/huulich-art/bandothucdia/releases/latest/download/BanDoThucDia.apk",
-  "sha256": "be80747d1d49d6645952451d2d48f7d7ec3ab657e06bf914d5c8b0184b872b06",
-  "notes": "Bản dựng 11: công cụ vẽ đường/vùng dùng nút biểu tượng gọn hơn (bỏ nút GPS); giữ nút Hoàn tác để lùi liên tục; khi vẽ tay kéo/phóng bản đồ bằng 2 ngón; kéo các đỉnh đã chấm để sửa hình.",
-  "build": 11
+  "sha256": "14d24e35c9f1f08afce38e7bfa9ae9e22c913b5b922dcdf84f54e13a7f7e0d9f",
+  "notes": "Bản đồ nền: danh sách vùng ảnh nền/vệ tinh đã tải offline (đặt tên vùng, bật/tắt, phóng tới, xóa); nút Zalo mở thẳng khung chat tác giả.",
+  "build": 3
 }
