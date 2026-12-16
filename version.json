@@ -1,8 +1,8 @@
 {
-  "versionCode": 47,
+  "versionCode": 48,
   "versionName": "1.8.0",
   "apk": "https://github.com/huulich-art/bandothucdia/releases/latest/download/BanDoThucDia.apk",
-  "sha256": "180694314b6f6a54e9a9cca078f9c5f90ccba7a8bd4a4a669168babe13c6c2dc",
-  "notes": "Nhập dữ liệu: giữ nguyên tên file làm tên lớp, nhóm theo xã (Dữ liệu TAB/MID > Tương Dương); thêm Hướng dẫn sử dụng có ảnh; tách mục Giới thiệu.",
-  "build": 6
+  "sha256": "37a251a76fa791fcf05ed81e8e82999414ae1c26f6610ee60f7902e4820bd37c",
+  "notes": "Nhập dữ liệu: giữ nguyên tên file, bỏ nhóm cấp 2, các lớp xếp theo thứ tự xã (lớp tiểu khu, khoảnh đi liền lớp gốc); Hướng dẫn sử dụng có ảnh.",
+  "build": 7
 }
