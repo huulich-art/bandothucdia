@@ -1,8 +1,8 @@
 {
-  "versionCode": 44,
+  "versionCode": 46,
   "versionName": "1.8.0",
   "apk": "https://github.com/huulich-art/bandothucdia/releases/latest/download/BanDoThucDia.apk",
-  "sha256": "14d24e35c9f1f08afce38e7bfa9ae9e22c913b5b922dcdf84f54e13a7f7e0d9f",
-  "notes": "Bản đồ nền: danh sách vùng ảnh nền/vệ tinh đã tải offline (đặt tên vùng, bật/tắt, phóng tới, xóa); nút Zalo mở thẳng khung chat tác giả.",
-  "build": 3
+  "sha256": "2d61eacfa510b00c6403ed2660b93230a5d32dd249f1f72d5da9ddd48bc58684",
+  "notes": "Thêm Hướng dẫn sử dụng có ảnh cho 10 chức năng (☰ → Hướng dẫn sử dụng), tách riêng mục Giới thiệu; biên bản không đánh số khi không có tên cơ quan; danh sách vùng ảnh nền đã tải offline; nút Zalo mở thẳng chat tác giả.",
+  "build": 5
 }
