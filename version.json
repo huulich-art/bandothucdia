@@ -1,8 +1,8 @@
 {
-  "versionCode": 49,
+  "versionCode": 50,
   "versionName": "1.8.0",
+  "build": 9,
   "apk": "https://github.com/huulich-art/bandothucdia/releases/latest/download/BanDoThucDia.apk",
-  "sha256": "38473677b8a71d23e5cfe24ff368d16d5dd61897cb93ad3c0cf66f62f2f01188",
-  "notes": "Điểm mới có độ cao; khi ghi GPS bản đồ tự bám vị trí máy; trang in hiện đủ lớp điểm/đường/vùng tự vẽ; thuộc tính viết hoa chữ đầu; vị trí ảnh chụp dùng ghim đầu tròn nhỏ.",
-  "build": 8
+  "notes": "Bản sửa lỗi:\n• Bật/tắt con mắt tổng của lớp Điểm, Đường, Vùng, Ảnh hiện trường thì con mắt từng đối tượng bên dưới bật/tắt theo (giống các lớp nhập vào).\n• Bật một đối tượng khi lớp đang tắt thì lớp tự bật; ẩn hết đối tượng thì lớp tự tắt.",
+  "sha256": "7023868ccc701ea0a08189264d32c272df3ead4ae397aa447b1eaf2f0d6cef2d"
 }
