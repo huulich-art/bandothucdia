@@ -1,8 +1,8 @@
 {
-  "versionCode": 54,
+  "versionCode": 56,
   "versionName": "1.8.1",
-  "build": 3,
+  "build": 5,
   "apk": "https://github.com/huulich-art/bandothucdia/releases/latest/download/BanDoThucDia.apk",
-  "notes": "Phiên bản 1.8.1 (bản dựng 03):\n• In trực tiếp: nút 🖨️ In trực tiếp ở Tạo trang in và nút 🖨️ In ở Tạo biên bản, in qua dịch vụ in của điện thoại, không cần lưu file.\n• Chạm vào lô: lô sáng lên, hiện đủ mọi trường của lớp.\n• Mở file JSON, MBTiles lớn không còn bị văng: đọc ở nền, kiểm tra bộ nhớ, báo lỗi rõ ràng.\n• Chú giải lô trên trang in: mẫu số căn giữa.\n• Gọn chữ trong hộp Kiểu hiển thị và Hiển thị lớp.",
-  "sha256": "4cee2b4950584c1c0e8821601f2e21500b68035def18f286152c3cafaaedce85"
+  "notes": "Phiên bản 1.8.1 (bản dựng 05):\n• Kiểu tô vùng giống MapInfo: 24 mẫu gạch, chấm, lưới (Kiểu hiển thị → Kiểu tô).\n• Đường, vùng tự vẽ: nút ⋮ ở từng đối tượng để đặt kiểu hiển thị riêng.\n• In biên bản trực tiếp: phông chữ giống Times New Roman, cách dòng và ngắt trang như file Word.\n• Nhập bảng MapInfo thiếu file .DAT: báo rõ để bổ sung.\n• Giữ các cải tiến bản dựng 03, 04.",
+  "sha256": "273a05c8917aa2abbacbfafb1b723b5ad26ffa95c1d956cd1317ae9b55f66a77"
 }
