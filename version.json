@@ -1,8 +1,8 @@
 {
-  "versionCode": 50,
-  "versionName": "1.8.0",
-  "build": 9,
+  "versionCode": 54,
+  "versionName": "1.8.1",
+  "build": 3,
   "apk": "https://github.com/huulich-art/bandothucdia/releases/latest/download/BanDoThucDia.apk",
-  "notes": "Bản sửa lỗi:\n• Bật/tắt con mắt tổng của lớp Điểm, Đường, Vùng, Ảnh hiện trường thì con mắt từng đối tượng bên dưới bật/tắt theo (giống các lớp nhập vào).\n• Bật một đối tượng khi lớp đang tắt thì lớp tự bật; ẩn hết đối tượng thì lớp tự tắt.",
-  "sha256": "7023868ccc701ea0a08189264d32c272df3ead4ae397aa447b1eaf2f0d6cef2d"
+  "notes": "Phiên bản 1.8.1 (bản dựng 03):\n• In trực tiếp: nút 🖨️ In trực tiếp ở Tạo trang in và nút 🖨️ In ở Tạo biên bản, in qua dịch vụ in của điện thoại, không cần lưu file.\n• Chạm vào lô: lô sáng lên, hiện đủ mọi trường của lớp.\n• Mở file JSON, MBTiles lớn không còn bị văng: đọc ở nền, kiểm tra bộ nhớ, báo lỗi rõ ràng.\n• Chú giải lô trên trang in: mẫu số căn giữa.\n• Gọn chữ trong hộp Kiểu hiển thị và Hiển thị lớp.",
+  "sha256": "4cee2b4950584c1c0e8821601f2e21500b68035def18f286152c3cafaaedce85"
 }
