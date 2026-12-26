@@ -1,8 +1,6 @@
 {
-  "versionCode": 57,
-  "versionName": "1.8.1",
-  "build": 6,
-  "apk": "https://github.com/huulich-art/bandothucdia/releases/latest/download/BanDoThucDia.apk",
-  "notes": "Phiên bản 1.8.1 (bản dựng 06):\n• Mở bản đồ nặng không còn văng: các lớp đường, vùng vẽ chung một ảnh đệm, tiết kiệm bộ nhớ.\n• Lớp lớn được đọc từng lớp ở nền; lớp đang tắt chỉ đọc khi máy đủ bộ nhớ.\n• Đổi kiểu, bật tắt lớp nặng không còn đơ màn hình (dựng và lưu ở nền).\n• Nhãn lô chỉ xếp lại khi dừng kéo bản đồ, kéo mượt hơn.\n• Máy sắp hết bộ nhớ: tự giải phóng bộ đệm thay vì bị đóng.\n• Giữ các cải tiến bản dựng 03–05.",
-  "sha256": "262fce462f877106653b6d28b30e4b1d3241a6a34620fc957b85b6676db52cc1"
+  "phienban": 58,
+  "ten": "V1",
+  "kichthuoc": 163407,
+  "sha256": "e599ddd51b240342276e4d0f685e49d5e47731233e54b1457252768b316586c2"
 }
